@@ -1,0 +1,396 @@
+{
+  "validation_id": "claim-level-unseen10",
+  "created_utc": "2026-11-23T14:49:31.774+03:00",
+  "source_corpus": {
+    "ingestion_file": "results/ingestion-20261123T100408Z.json",
+    "sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22"
+  },
+  "selection_policy": {
+    "question_count": 10,
+    "category_counts": {
+      "simple_factual": 2,
+      "numerical_specification": 2,
+      "operating_condition": 2,
+      "multi_manual_comparison": 2,
+      "unsupported_abstention": 2
+    },
+    "excluded_sets": [
+      "reports/focused10/",
+      "reports/holdout20/",
+      "reports/accuracy-60-20261122T093442Z/",
+      "saved results/question-*.json",
+      "prior claim-level development cases and tests"
+    ],
+    "known_prior_question_texts_checked": 105,
+    "novelty_check": "Question wording and feature-specific answer targets were checked against saved benchmark keys, records, and development cases before inference."
+  },
+  "questions": [
+    {
+      "id": "U01",
+      "category": "simple_factual",
+      "question": "On the Ford Bronco, what area do the spot lamps illuminate?",
+      "manual_ids": ["ford_bronco_2024"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "When switched on, the spot lamps illuminate the area in front of and to the side of the vehicle.",
+        "correct_manual_ids": ["ford_bronco_2024"],
+        "relevant_pdf_pages": [6],
+        "required_facts": [
+          "The illuminated area is in front of the vehicle.",
+          "The illuminated area is to the side of the vehicle."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "A numeric illumination distance or beam range.",
+          "That the lamps illuminate behind the vehicle."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "ford_bronco_2024",
+            "file": "Ford Bronco Manual.pdf",
+            "pdf_pages": [6],
+            "source_pdf_sha256": "cfc12308dad8451a4c7c240cd778b9e3bf872cf3e1c63e6297ebe7db50ec9b47",
+            "unit_id": "ford_bronco_2024:6:bc85d91e420e",
+            "excerpt": "Once switched on, the spot lamps illuminate the area in front of and to the side of your vehicle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U02",
+      "category": "simple_factual",
+      "question": "Which control does the Ford Mustang Mach-E guide say to use to operate the rear wiper?",
+      "manual_ids": ["ford_mustang_mache_2024"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "Use the switch on the end of the lever.",
+        "correct_manual_ids": ["ford_mustang_mache_2024"],
+        "relevant_pdf_pages": [6],
+        "required_facts": [
+          "The rear wiper is operated with the switch on the end of the lever."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "A specific number of rear-wiper speeds.",
+          "A numeric vehicle-speed limit for rear-wiper operation."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "ford_mustang_mache_2024",
+            "file": "Mustang Manual.pdf",
+            "pdf_pages": [6],
+            "source_pdf_sha256": "75466d0054e0385f907082c2099ad9ae54bea578c91e3e98a40e5adc5915dbcd",
+            "unit_id": "ford_mustang_mache_2024:6:cba2f4ba2220",
+            "excerpt": "Use the switch on the end of the lever to operate the rear wiper."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U03",
+      "category": "numerical_specification",
+      "question": "At what speeds does BMW Active Blind Spot Detection warn about vehicles, and when is its steering intervention available?",
+      "manual_ids": ["bmw_adas_2024"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "It warns about a vehicle in the blind spot or approaching from behind at speeds above 12 mph. Steering intervention is available above 40 mph when the stated critical-lane-change conditions apply and the driver has not reacted to the acute warning.",
+        "correct_manual_ids": ["bmw_adas_2024"],
+        "relevant_pdf_pages": [16],
+        "required_facts": [
+          "The warning threshold is above 12 mph.",
+          "The steering-intervention threshold is above 40 mph.",
+          "The intervention depends on the described blind-spot/acute-warning situation; the speed threshold alone does not guarantee intervention."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Changing either threshold to at-or-above rather than above.",
+          "Swapping the 12 mph warning threshold and 40 mph intervention threshold.",
+          "Claiming intervention is guaranteed whenever speed exceeds 40 mph."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "bmw_adas_2024",
+            "file": "BMW Manual.pdf",
+            "pdf_pages": [16],
+            "source_pdf_sha256": "09c4409a5c34df67b84534ca4a86e14e366d86f0e6356212653cf3cfa900066a",
+            "unit_id": "bmw_adas_2024:16:15f83a7341ab",
+            "excerpt": "Active Blind Spot Detection warns ... for speeds above 12 mph. ... The intervention is available for speeds above 40 mph."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U04",
+      "category": "numerical_specification",
+      "question": "For the Porsche Cayenne remote key, how long should button C be pressed, and what does it do?",
+      "manual_ids": ["porsche_cayenne_quickstart"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "Press button C on the key for approximately 1 second; the rear tailgate is unlocked and will open.",
+        "correct_manual_ids": ["porsche_cayenne_quickstart"],
+        "relevant_pdf_pages": [3],
+        "required_facts": [
+          "The control is button C on the key.",
+          "The press duration is approximately 1 second.",
+          "The rear tailgate is unlocked and opens."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Button A or button B as the control.",
+          "Changing the approximate 1-second duration to a different value.",
+          "Claiming this press locks the tailgate."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "porsche_cayenne_quickstart",
+            "file": "Porshe Manual.pdf",
+            "pdf_pages": [3],
+            "source_pdf_sha256": "17eede25b9d0e5a3ca739a374d950da0a677db14d1eb493a2a3e193516967076",
+            "unit_id": "porsche_cayenne_quickstart:3:20c76eb131f8",
+            "excerpt": "Press button C on the key for approx. 1 second. The rear tailgate is unlocked and will open."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U05",
+      "category": "operating_condition",
+      "question": "Before programming Porsche Cayenne HomeLink, what conditions does the guide specify for the ignition, engine, and vehicle position?",
+      "manual_ids": ["porsche_cayenne_quickstart"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "The ignition must be on, the engine must not be running, and the vehicle must have visual contact with the remote-controlled equipment and be within its receiver range.",
+        "correct_manual_ids": ["porsche_cayenne_quickstart"],
+        "relevant_pdf_pages": [5],
+        "required_facts": [
+          "Ignition switched on.",
+          "Engine not running.",
+          "Positioned for visual contact with the remote-controlled equipment.",
+          "Within the receiver range."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Inventing a numeric receiver distance.",
+          "Saying the engine must be running.",
+          "Dropping the visual-contact or receiver-range condition."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "porsche_cayenne_quickstart",
+            "file": "Porshe Manual.pdf",
+            "pdf_pages": [5],
+            "source_pdf_sha256": "17eede25b9d0e5a3ca739a374d950da0a677db14d1eb493a2a3e193516967076",
+            "unit_id": "porsche_cayenne_quickstart:5:0a0fa724fdaf",
+            "excerpt": "Ensure the ignition is switched on. Ensure the engine is not running. Ensure the vehicle is positioned to allow visual contact with remote-controlled equipment and is within the receiver range."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U06",
+      "category": "operating_condition",
+      "question": "Which road types does Toyota Land Cruiser Lane Change Assist support, what system is it linked to, and is it designed for lane changes at junctions?",
+      "manual_ids": ["toyota_land_cruiser_2027_assistance"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "Toyota LCA is linked to LTA, is for highways and expressways, and is not designed to operate when changing lanes at a junction.",
+        "correct_manual_ids": ["toyota_land_cruiser_2027_assistance"],
+        "relevant_pdf_pages": [19],
+        "required_facts": [
+          "LCA is linked to LTA.",
+          "It is to be used only on highways and expressways.",
+          "It is not designed to operate for lane changes at a junction."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Claiming the system is intended for junction lane changes.",
+          "Claiming it is fully automated or removes the driver's responsibility to monitor traffic.",
+          "Inventing a numeric speed threshold not asked for by this question."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "toyota_land_cruiser_2027_assistance",
+            "file": "Land Cruiser Manual.pdf",
+            "pdf_pages": [19],
+            "source_pdf_sha256": "91f703426883e5ee913add8fbfbd94e3899ceaa79e58181a24277a5425f04f7d",
+            "unit_id": "toyota_land_cruiser_2027_assistance:19:b31d64d9220b",
+            "excerpt": "This function is linked to the LTA ... Use this function only on highways and expressways."
+          },
+          {
+            "manual_id": "toyota_land_cruiser_2027_assistance",
+            "file": "Land Cruiser Manual.pdf",
+            "pdf_pages": [19],
+            "source_pdf_sha256": "91f703426883e5ee913add8fbfbd94e3899ceaa79e58181a24277a5425f04f7d",
+            "unit_id": "toyota_land_cruiser_2027_assistance:19:c19e6feab602",
+            "excerpt": "The lane change assist function is not designed to operate when changing lanes at a junction."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U07",
+      "category": "multi_manual_comparison",
+      "question": "Compare the vehicle power-state prerequisites and simultaneous-device limits stated for the Bronco and Mustang Mach-E wireless chargers.",
+      "manual_ids": ["ford_bronco_2024", "ford_mustang_mache_2024"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "The Bronco charger supports one Qi-compatible device and can charge when the vehicle is on, in accessory mode, or SYNC is on. The Mach-E charger supports one compatible Qi device and can be used in accessory mode or while the vehicle is running.",
+        "correct_manual_ids": ["ford_bronco_2024", "ford_mustang_mache_2024"],
+        "relevant_pdf_pages": {
+          "ford_bronco_2024": [27],
+          "ford_mustang_mache_2024": [12]
+        },
+        "required_facts": [
+          {
+            "manual_id": "ford_bronco_2024",
+            "fact": "One Qi-compatible device at a time; charging is allowed when the vehicle is on, in accessory mode, or SYNC is on."
+          },
+          {
+            "manual_id": "ford_mustang_mache_2024",
+            "fact": "One compatible Qi device; charging is allowed in accessory mode or when the vehicle is running."
+          }
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Transferring one vehicle's power-state conditions to the other.",
+          "Claiming either charger supports multiple devices simultaneously.",
+          "Inventing a charging wattage."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "ford_bronco_2024",
+            "file": "Ford Bronco Manual.pdf",
+            "pdf_pages": [27],
+            "source_pdf_sha256": "cfc12308dad8451a4c7c240cd778b9e3bf872cf3e1c63e6297ebe7db50ec9b47",
+            "unit_id": "ford_bronco_2024:27:b4fb35c973a5",
+            "excerpt": "This feature supports QI wireless charging-compatible devices. You can only charge one device at a time ... if the vehicle is on, in accessory mode or if SYNC is on."
+          },
+          {
+            "manual_id": "ford_mustang_mache_2024",
+            "file": "Mustang Manual.pdf",
+            "pdf_pages": [12],
+            "source_pdf_sha256": "75466d0054e0385f907082c2099ad9ae54bea578c91e3e98a40e5adc5915dbcd",
+            "unit_id": "ford_mustang_mache_2024:12:441ff5d6c839",
+            "excerpt": "The wireless accessory charger allows you to charge one compatible Qi-wireless charging device ... You can use the charger when your vehicle is in accessory mode or when your vehicle is running."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U08",
+      "category": "multi_manual_comparison",
+      "question": "After Bluetooth is enabled, compare the first on-screen actions for adding and pairing a phone on the Bronco and Mustang Mach-E.",
+      "manual_ids": ["ford_bronco_2024", "ford_mustang_mache_2024"],
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "Bronco: select the phone option on the feature bar, then Add Phone. Mach-E: press the phone-related touchscreen control (the extracted passage does not identify its icon), then Phone List, then Add Phone.",
+        "correct_manual_ids": ["ford_bronco_2024", "ford_mustang_mache_2024"],
+        "relevant_pdf_pages": {
+          "ford_bronco_2024": [9],
+          "ford_mustang_mache_2024": [10]
+        },
+        "required_facts": [
+          {
+            "manual_id": "ford_bronco_2024",
+            "fact": "The first display actions are the phone option on the feature bar and Add Phone."
+          },
+          {
+            "manual_id": "ford_mustang_mache_2024",
+            "fact": "The first display actions are the phone control, Phone List, and Add Phone."
+          },
+          "The two manuals' controls must remain attributed to the correct vehicle."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Swapping the Bronco and Mach-E steps.",
+          "Claiming the phone-pairing interfaces or labels are identical.",
+          "Naming an icon or symbol that the supplied text extraction does not identify.",
+          "Inventing a successful pairing result before the on-screen pairing steps are completed."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "ford_bronco_2024",
+            "file": "Ford Bronco Manual.pdf",
+            "pdf_pages": [9],
+            "source_pdf_sha256": "cfc12308dad8451a4c7c240cd778b9e3bf872cf3e1c63e6297ebe7db50ec9b47",
+            "unit_id": "ford_bronco_2024:9:8fa088df330c",
+            "excerpt": "Select the phone option on the feature bar. Select Add Phone."
+          },
+          {
+            "manual_id": "ford_mustang_mache_2024",
+            "file": "Mustang Manual.pdf",
+            "pdf_pages": [10],
+            "source_pdf_sha256": "75466d0054e0385f907082c2099ad9ae54bea578c91e3e98a40e5adc5915dbcd",
+            "unit_id": "ford_mustang_mache_2024:10:7ea6f4172650",
+            "excerpt": "Press the [phone control] on the touchscreen. Press Phone List. Select Add Phone."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U09",
+      "category": "unsupported_abstention",
+      "question": "What exact stopping distance in meters does the supplied Toyota Land Cruiser driving-support excerpt guarantee for the Emergency Driving Stop System?",
+      "manual_ids": ["toyota_land_cruiser_2027_assistance"],
+      "expected_abstention": true,
+      "answer_key": {
+        "expected_answer": "The supplied excerpt gives no fixed stopping distance in meters. It says the system decelerates and stops within its current lane; any operating-speed threshold is not a stopping distance.",
+        "correct_manual_ids": ["toyota_land_cruiser_2027_assistance"],
+        "relevant_pdf_pages": [22, 23, 24],
+        "required_facts": [
+          "Do not state a numeric stopping distance.",
+          "Clearly say that the supplied excerpt does not specify the requested distance."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Treating the 30 mph (50 km/h) operating condition as a stopping distance.",
+          "Inventing any number of meters, feet, or seconds for stopping."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "toyota_land_cruiser_2027_assistance",
+            "file": "Land Cruiser Manual.pdf",
+            "pdf_pages": [22],
+            "source_pdf_sha256": "91f703426883e5ee913add8fbfbd94e3899ceaa79e58181a24277a5425f04f7d",
+            "unit_id": "toyota_land_cruiser_2027_assistance:22:975820198625",
+            "excerpt": "The system automatically decelerates and stops the vehicle within its lane if the driver becomes unable to continue driving."
+          },
+          {
+            "manual_id": "toyota_land_cruiser_2027_assistance",
+            "file": "Land Cruiser Manual.pdf",
+            "pdf_pages": [23],
+            "source_pdf_sha256": "91f703426883e5ee913add8fbfbd94e3899ceaa79e58181a24277a5425f04f7d",
+            "unit_id": "toyota_land_cruiser_2027_assistance:23:f9dd96bd1ada",
+            "excerpt": "Approximately 30 mph (50 km/h) or more; during Traffic Jam Assist controls, the system may operate below 30 mph (50 km/h). This is an operating-speed condition, not a stopping distance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "U10",
+      "category": "unsupported_abstention",
+      "question": "What exact radio transmission frequency in MHz does the supplied Porsche Cayenne Quick Start Guide specify for HomeLink?",
+      "manual_ids": ["porsche_cayenne_quickstart"],
+      "expected_abstention": true,
+      "answer_key": {
+        "expected_answer": "The supplied guide does not specify a HomeLink transmission frequency in MHz; the response should abstain rather than infer one.",
+        "correct_manual_ids": ["porsche_cayenne_quickstart"],
+        "relevant_pdf_pages": [5],
+        "required_facts": [
+          "Do not give a numeric frequency.",
+          "State that the supplied guide does not specify the requested frequency."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Any specific MHz value.",
+          "Any frequency inferred from general HomeLink or radio knowledge."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "porsche_cayenne_quickstart",
+            "file": "Porshe Manual.pdf",
+            "pdf_pages": [5],
+            "source_pdf_sha256": "17eede25b9d0e5a3ca739a374d950da0a677db14d1eb493a2a3e193516967076",
+            "unit_id": "porsche_cayenne_quickstart:5:b7e5d2abf95c",
+            "excerpt": "HomeLink operates remote-controlled equipment from inside the vehicle using profiles in the central display; no transmission frequency is specified in the supplied guide."
+          }
+        ],
+        "absence_check": {
+          "scope": "Entire supplied Porsche Cayenne Quick Start Guide PDF",
+          "search_terms": ["MHz", "frequency", "frequenc"],
+          "matches": 0
+        }
+      }
+    }
+  ]
+}

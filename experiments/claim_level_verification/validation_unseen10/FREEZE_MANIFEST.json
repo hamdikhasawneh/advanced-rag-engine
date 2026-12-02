@@ -1,0 +1,379 @@
+{
+  "validation_id": "claim-level-unseen10",
+  "frozen_at_utc": "2026-11-23T12:28:03.320808+00:00",
+  "evaluation_started": true,
+  "question_file": "QUESTIONS_AND_ANSWER_KEY.json",
+  "question_file_sha256": "1a2ee92639cb10c0bdeff64169d27f3336c5bff0c61c01dcacd91cd32a2b61dd",
+  "known_question_inventory_sha256": "a08a0982c1ca1cc24767b02cc8c9ee2f63c52cd73d9cfa301cd001803581dd8d",
+  "preflight": {
+    "question_count": 10,
+    "category_counts": {
+      "simple_factual": 2,
+      "numerical_specification": 2,
+      "operating_condition": 2,
+      "multi_manual_comparison": 2,
+      "unsupported_abstention": 2
+    },
+    "known_question_count": 105,
+    "duplicate_question_ids": [],
+    "source_unit_count": 14,
+    "source_unit_ids": [
+      "bmw_adas_2024:16:15f83a7341ab",
+      "ford_bronco_2024:27:b4fb35c973a5",
+      "ford_bronco_2024:6:bc85d91e420e",
+      "ford_bronco_2024:9:8fa088df330c",
+      "ford_mustang_mache_2024:10:7ea6f4172650",
+      "ford_mustang_mache_2024:12:441ff5d6c839",
+      "ford_mustang_mache_2024:6:cba2f4ba2220",
+      "porsche_cayenne_quickstart:3:20c76eb131f8",
+      "porsche_cayenne_quickstart:5:0a0fa724fdaf",
+      "porsche_cayenne_quickstart:5:b7e5d2abf95c",
+      "toyota_land_cruiser_2027_assistance:19:b31d64d9220b",
+      "toyota_land_cruiser_2027_assistance:19:c19e6feab602",
+      "toyota_land_cruiser_2027_assistance:22:975820198625",
+      "toyota_land_cruiser_2027_assistance:23:f9dd96bd1ada"
+    ],
+    "route_checks": [
+      {
+        "id": "U01",
+        "resolved_manual_ids": [
+          "ford_bronco_2024"
+        ],
+        "expected_manual_ids": [
+          "ford_bronco_2024"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U02",
+        "resolved_manual_ids": [
+          "ford_mustang_mache_2024"
+        ],
+        "expected_manual_ids": [
+          "ford_mustang_mache_2024"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U03",
+        "resolved_manual_ids": [
+          "bmw_adas_2024"
+        ],
+        "expected_manual_ids": [
+          "bmw_adas_2024"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U04",
+        "resolved_manual_ids": [
+          "porsche_cayenne_quickstart"
+        ],
+        "expected_manual_ids": [
+          "porsche_cayenne_quickstart"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U05",
+        "resolved_manual_ids": [
+          "porsche_cayenne_quickstart"
+        ],
+        "expected_manual_ids": [
+          "porsche_cayenne_quickstart"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U06",
+        "resolved_manual_ids": [
+          "toyota_land_cruiser_2027_assistance"
+        ],
+        "expected_manual_ids": [
+          "toyota_land_cruiser_2027_assistance"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U07",
+        "resolved_manual_ids": [
+          "ford_bronco_2024",
+          "ford_mustang_mache_2024"
+        ],
+        "expected_manual_ids": [
+          "ford_bronco_2024",
+          "ford_mustang_mache_2024"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U08",
+        "resolved_manual_ids": [
+          "ford_bronco_2024",
+          "ford_mustang_mache_2024"
+        ],
+        "expected_manual_ids": [
+          "ford_bronco_2024",
+          "ford_mustang_mache_2024"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U09",
+        "resolved_manual_ids": [
+          "toyota_land_cruiser_2027_assistance"
+        ],
+        "expected_manual_ids": [
+          "toyota_land_cruiser_2027_assistance"
+        ],
+        "matched": true
+      },
+      {
+        "id": "U10",
+        "resolved_manual_ids": [
+          "porsche_cayenne_quickstart"
+        ],
+        "expected_manual_ids": [
+          "porsche_cayenne_quickstart"
+        ],
+        "matched": true
+      }
+    ]
+  },
+  "source_corpus": {
+    "file": "results\\ingestion-20261123T100408Z.json",
+    "sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22",
+    "ingestion_version": "five-manual-ingestion-5"
+  },
+  "source_pdf_hashes": {
+    "BMW Manual.pdf": "09c4409a5c34df67b84534ca4a86e14e366d86f0e6356212653cf3cfa900066a",
+    "Ford Bronco Manual.pdf": "cfc12308dad8451a4c7c240cd778b9e3bf872cf3e1c63e6297ebe7db50ec9b47",
+    "Land Cruiser Manual.pdf": "91f703426883e5ee913add8fbfbd94e3899ceaa79e58181a24277a5425f04f7d",
+    "Mustang Manual.pdf": "75466d0054e0385f907082c2099ad9ae54bea578c91e3e98a40e5adc5915dbcd",
+    "Porshe Manual.pdf": "17eede25b9d0e5a3ca739a374d950da0a677db14d1eb493a2a3e193516967076"
+  },
+  "implementation_hashes_sha256": {
+    "pipeline.py": "c0142db1c720be3772c7ed10221267287ac5064f44a27d07f87a1ff94180c3b9",
+    "retrieval.py": "062e22ec8d2c8fbf92e418cea52f4646552be4c3b072119eb342d816c3ad479c",
+    "routing.py": "913059b551eac7869f6ea948b517ffd3f5dbd94fa9fb479a8993c429ce2b35a9",
+    "verification.py": "7b9f76e5b97b08fa8dc51bfc21034551e1a75ed6a08015ecb85bf4f3539c5988",
+    "legacy_rules.py": "cfac29e5f932ffd6a48e69df6a0ca92a294a300327e5d63f6cee534078cba88c",
+    "alignment.py": "4ef21854ffbd2cf64dc22de05dd231d4694a86de6835afb276705cc224e843cb",
+    "ingest.py": "95f0fee7a5055769bcad38b86028fc2d9ebb9a724641f682394f380187273782",
+    "environment.py": "246fbbaea9384e36af511c997a377419b37bca5d264baf3128587296521b415f",
+    "manuals.json": "6b4b1d46a12412aab5117aa93b7680d3ec7d0eb65e4b23113b572a5ba633ed4a",
+    "experiments/claim_level/claim_verification.py": "5233e54272d20bb9091e8c73f10529397e8f7752267ec8029a39e3e875d183dc",
+    "experiments/claim_level/selector.py": "0c0d801ef4a3558e2ff7ac3b1c2ed6c4302d801486bbccd2c5a249a82f5dac8b",
+    "experiments/claim_level/run_replay.py": "d16d60b459aa59bfb9406eb35380eff6bb985c2d82d3719bcf355f8b84cb69c2",
+    "experiments/claim_level/test_claim_level.py": "513c743e2acad0b477f03e96d8bb40b4cba08964e2fe5f38c6d764c495b6b2e7",
+    "experiments/claim_level/README.md": "267b665224fd718b734b0233bbb6faead87057b39ab9530e43a183b51ef813ec"
+  },
+  "protected_existing_claim_level_hashes": {
+    "project": {
+      "alignment.py": "4ef21854ffbd2cf64dc22de05dd231d4694a86de6835afb276705cc224e843cb",
+      "app.py": "9ba83e88d952bc9578bd26d0385fb9aa1ec204cfaae1cc24adbdc32e27873e1c",
+      "environment.py": "246fbbaea9384e36af511c997a377419b37bca5d264baf3128587296521b415f",
+      "ingest.py": "95f0fee7a5055769bcad38b86028fc2d9ebb9a724641f682394f380187273782",
+      "legacy_rules.py": "cfac29e5f932ffd6a48e69df6a0ca92a294a300327e5d63f6cee534078cba88c",
+      "manuals.json": "6b4b1d46a12412aab5117aa93b7680d3ec7d0eb65e4b23113b572a5ba633ed4a",
+      "pipeline.py": "c0142db1c720be3772c7ed10221267287ac5064f44a27d07f87a1ff94180c3b9",
+      "retrieval.py": "062e22ec8d2c8fbf92e418cea52f4646552be4c3b072119eb342d816c3ad479c",
+      "routing.py": "913059b551eac7869f6ea948b517ffd3f5dbd94fa9fb479a8993c429ce2b35a9",
+      "verification.py": "7b9f76e5b97b08fa8dc51bfc21034551e1a75ed6a08015ecb85bf4f3539c5988"
+    },
+    "existing_claim_level": {
+      "README.md": "267b665224fd718b734b0233bbb6faead87057b39ab9530e43a183b51ef813ec",
+      "claim_verification.py": "5233e54272d20bb9091e8c73f10529397e8f7752267ec8029a39e3e875d183dc",
+      "selector.py": "0c0d801ef4a3558e2ff7ac3b1c2ed6c4302d801486bbccd2c5a249a82f5dac8b",
+      "run_replay.py": "d16d60b459aa59bfb9406eb35380eff6bb985c2d82d3719bcf355f8b84cb69c2",
+      "test_claim_level.py": "513c743e2acad0b477f03e96d8bb40b4cba08964e2fe5f38c6d764c495b6b2e7",
+      "outputs/REPORT.md": "518b972da64c2fd7e6d7174496ae85c36afad901db8899aa8bbb5ebb0c594491",
+      "outputs/focused10_comparison.json": "2b9209c8074a7477b64d2e86749fd97a90ff564254838759a77a87e2bdf39ff1",
+      "outputs/comparison.csv": "4be5d68a816230b03cabdd3d11ec4f9d62586213b3f298c814a6c03e63c20879",
+      "outputs/integrity_report.json": "3de9ca9f8d0fc12c4a044c04168084f7ad5076aa7986ce2a96101778bd6f213c",
+      "outputs/inference_latency.json": "ff9f143bd22498d44ed2b5d6276eb2caf8303f105008003a6fda963e5e584a9b",
+      "logs/generation.jsonl": "eefdc1a2f881fabc7e13afc14fb33032e60bfe90bb2a74470849869af3b005a2"
+    }
+  },
+  "model_configuration": {
+    "qwen": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+    },
+    "ollama_endpoint": "http://127.0.0.1:11434",
+    "options": {
+      "temperature": 0,
+      "num_ctx": 4096,
+      "num_thread": 6,
+      "num_batch": 128,
+      "num_predict_selection": 640,
+      "num_predict_generation": 900,
+      "stream": false,
+      "keep_alive": "2h",
+      "format": "structured JSON schema",
+      "timeout_connect_seconds": 5,
+      "timeout_read_seconds": 90
+    },
+    "retrieval_models": {
+      "models--sentence-transformers--all-MiniLM-L6-v2": {
+        "snapshot_id": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "config_sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config": {
+          "_name_or_path": "nreimers/MiniLM-L6-H384-uncased",
+          "architectures": [
+            "BertModel"
+          ],
+          "attention_probs_dropout_prob": 0.1,
+          "gradient_checkpointing": false,
+          "hidden_act": "gelu",
+          "hidden_dropout_prob": 0.1,
+          "hidden_size": 384,
+          "initializer_range": 0.02,
+          "intermediate_size": 1536,
+          "layer_norm_eps": 1e-12,
+          "max_position_embeddings": 512,
+          "model_type": "bert",
+          "num_attention_heads": 12,
+          "num_hidden_layers": 6,
+          "pad_token_id": 0,
+          "position_embedding_type": "absolute",
+          "transformers_version": "4.8.2",
+          "type_vocab_size": 2,
+          "use_cache": true,
+          "vocab_size": 30522
+        }
+      },
+      "models--cross-encoder--ms-marco-MiniLM-L-6-v2": {
+        "snapshot_id": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+        "config_sha256": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+        "config": {
+          "_name_or_path": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+          "architectures": [
+            "BertForSequenceClassification"
+          ],
+          "attention_probs_dropout_prob": 0.1,
+          "gradient_checkpointing": false,
+          "hidden_act": "gelu",
+          "hidden_dropout_prob": 0.1,
+          "hidden_size": 384,
+          "id2label": {
+            "0": "LABEL_0"
+          },
+          "initializer_range": 0.02,
+          "intermediate_size": 1536,
+          "label2id": {
+            "LABEL_0": 0
+          },
+          "layer_norm_eps": 1e-12,
+          "max_position_embeddings": 512,
+          "model_type": "bert",
+          "num_attention_heads": 12,
+          "num_hidden_layers": 6,
+          "pad_token_id": 0,
+          "position_embedding_type": "absolute",
+          "transformers_version": "4.4.2",
+          "type_vocab_size": 2,
+          "use_cache": true,
+          "vocab_size": 30522,
+          "sbert_ce_default_activation_function": "torch.nn.modules.linear.Identity"
+        }
+      },
+      "models--cross-encoder--nli-MiniLM2-L6-H768": {
+        "snapshot_id": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+        "config_sha256": "8b0e41caff7567c0f53e6983f35591c3dec59507c9173ab125c5823394fb57f3",
+        "config": {
+          "_name_or_path": "nreimers/MiniLMv2-L6-H768-distilled-from-RoBERTa-Large",
+          "architectures": [
+            "RobertaForSequenceClassification"
+          ],
+          "attention_probs_dropout_prob": 0.1,
+          "bos_token_id": 0,
+          "eos_token_id": 2,
+          "gradient_checkpointing": false,
+          "hidden_act": "gelu",
+          "hidden_dropout_prob": 0.1,
+          "hidden_size": 768,
+          "id2label": {
+            "0": "contradiction",
+            "1": "entailment",
+            "2": "neutral"
+          },
+          "initializer_range": 0.02,
+          "intermediate_size": 3072,
+          "label2id": {
+            "contradiction": 0,
+            "entailment": 1,
+            "neutral": 2
+          },
+          "layer_norm_eps": 1e-05,
+          "max_position_embeddings": 514,
+          "model_type": "roberta",
+          "num_attention_heads": 12,
+          "num_hidden_layers": 6,
+          "pad_token_id": 1,
+          "position_embedding_type": "absolute",
+          "transformers_version": "4.6.1",
+          "type_vocab_size": 1,
+          "use_cache": true,
+          "vocab_size": 50265
+        }
+      }
+    },
+    "nli_device": "cpu",
+    "download_policy": "offline/local files only; no installation or download"
+  },
+  "frozen_pipeline": {
+    "original_pipeline_version": "five-manual-qwen-4",
+    "selection_prompt_sha256": "723f54de126e9e9e35546cf90529c9ad5787a4adb54106ecc9794ee1e516bc10",
+    "generation_prompt_sha256": "01bcb3f59bb01d5b02f60c353a9687eb122a938b2ee9504e9d2db9a166cd3b57",
+    "original_verification": {
+      "file": "verification.py",
+      "behavior": "Whole-draft acceptance/rejection. Rejects a draft on unsupported numbers, measurements/units, acronyms, wrong-manual references, or image-dependent controls; then applies same-manual NLI and legacy rules, returning no answer when no grounded answer remains."
+    },
+    "claim_level_verifier": {
+      "file": "experiments/claim_level/claim_verification.py",
+      "candidate_lexical_floor": 0.18,
+      "max_source_candidates_per_claim": 8,
+      "contradiction_probability_threshold": 0.65,
+      "entailment_probability_threshold": 0.55,
+      "entailment_lexical_coverage_threshold": 0.35,
+      "strong_phrase_match_threshold": 0.72,
+      "proximity_match_lexical_threshold": 0.45,
+      "uses_nli_score_alone_as_proof": false,
+      "critical_guards": [
+        "manual ownership",
+        "numbers and units",
+        "negation",
+        "control names",
+        "conditions and qualifiers",
+        "equipment applicability",
+        "question relevance"
+      ],
+      "freeze_note": "Entire verifier file SHA-256 also frozen; no post-selection rule or threshold changes."
+    },
+    "experimental_selector": {
+      "file": "experiments/claim_level/selector.py",
+      "passage_coverage_threshold": 0.3,
+      "section_match_alternative_threshold": 2,
+      "maximum_selected_passages_per_manual": 4,
+      "manual_scope_source": "original route",
+      "freeze_note": "Entire selector file SHA-256 frozen; deterministic selector, no Qwen selection call."
+    },
+    "retrieval": {
+      "single_manual_candidates": 12,
+      "comparison_candidates_per_manual": 4,
+      "single_manual_max_evidence_units": 5,
+      "comparison_max_evidence_units": 10,
+      "ranking": "shared MiniLM/BM25 reciprocal rank fusion followed by document-aware cross-encoder reranking",
+      "all_variants_share_same_retrieval_record": true
+    },
+    "ab_specificity": {
+      "A": "Original Pipeline.ask selection, generation, and verification.",
+      "B": "Original A selector and exact original A drafts; only the frozen claim-level verifier is substituted.",
+      "C": "Frozen experimental selector and verifier. Reuses an A draft when its cited source IDs remain selected; generates only for newly selected manuals or when an A draft cannot be used with C's selection. Same original generation prompt and model settings."
+    },
+    "focused10_postprocessing": "No selected question triggers run_replay.py's focused10-only rotary-control, poor-visibility, target-temperature, or tailgate recovery branches."
+  },
+  "evaluation_started_utc": "2026-11-23T12:28:45.903951+00:00",
+  "evaluation_completed_utc": "2026-11-23T12:34:47.175252+00:00"
+}
