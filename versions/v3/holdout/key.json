@@ -1,0 +1,27 @@
+[
+  {
+    "id": "N1",
+    "question": "On my Bronco, how do the quarter-turn clips move when taking off and refitting a fender flare, and should the clips come out of the flare?",
+    "expected": "Bronco PDF 23: five clips counterclockwise to unlock; clockwise to lock. Do not remove quarter pins or pushpins from flare."
+  },
+  {
+    "id": "N2",
+    "question": "What marking must a Land Cruiser Lane Change Assist detect on the side where I intend to move?",
+    "expected": "Toyota PDF 19: if equipped, a broken white line on the intended lane-change side."
+  },
+  {
+    "id": "N3",
+    "question": "Compare the flash confirmation when I lock all doors with the Mach-E remote and when I lock a Cayenne door using Comfort Access.",
+    "expected": "Mach-E PDF 16: press lock once, one short turn-signal flash. Cayenne PDF 4: touch proximity sensor A, two emergency flasher flashes and two audible signals."
+  },
+  {
+    "id": "N4",
+    "question": "How many seconds does the BMW guide guarantee it will take Automatic Park Assistant to finish a diagonal parking maneuver?",
+    "expected": "BMW PDF 22: duration not specified; no time guarantee. Abstain."
+  },
+  {
+    "id": "N5",
+    "question": "Where can I find the factory keypad entry code in the Mach-E, and how long may I pause between digits?",
+    "expected": "Mach-E PDF 16: five-digit code on owner's wallet card in glove compartment; each digit within five seconds of preceding digit."
+  }
+]

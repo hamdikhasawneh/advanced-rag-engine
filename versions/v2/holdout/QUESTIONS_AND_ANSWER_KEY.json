@@ -1,0 +1,177 @@
+{
+  "holdout_id": "v2-natural-language-five-manual-7",
+  "created_before_inference": true,
+  "source_corpus_sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22",
+  "questions": [
+    {
+      "id": "V01",
+      "category": "single_manual",
+      "question": "What kind of roads is BMW Assisted Driving Mode Plus intended for, and how does the guide define them?",
+      "manual_ids": ["bmw_adas_2024"],
+      "expected_answer": "It is intended only for controlled-access highways, meaning highways structurally separated from oncoming traffic and with access only via on-ramps and off-ramps. The guide says to deactivate it if enabled on another type of road.",
+      "source_pages": [8],
+      "source_unit_ids": ["bmw_adas_2024:8:11f29fc88490"],
+      "source_passages": [
+        "This system is only intended on controlled access highways, i.e. highways with structural separation from oncoming traffic and defined access only via on-ramps and off-ramps. Deactivate the system if it is enabled on a road other than a controlled access highway."
+      ],
+      "required_facts_and_conditions": [
+        "The system is intended only for controlled-access highways.",
+        "Those highways have structural separation from oncoming traffic.",
+        "Access is defined only via on-ramps and off-ramps.",
+        "The guide says to deactivate it if enabled on another type of road."
+      ],
+      "forbidden_claims": [
+        "It is safe or intended for every divided road.",
+        "It may be used on ordinary roads if the driver is attentive.",
+        "Any speed limit or other functional requirement not in the cited passage."
+      ],
+      "expected_abstention": false
+    },
+    {
+      "id": "V02",
+      "category": "single_manual",
+      "question": "When does the Ford Bronco guide say the front fog lamps should be used?",
+      "manual_ids": ["ford_bronco_2024"],
+      "expected_answer": "If equipped, use the front fog lamps only during reduced visibility.",
+      "source_pages": [6],
+      "source_unit_ids": ["ford_bronco_2024:6:0f03dfaf7d99"],
+      "source_passages": [
+        "Note: Only use fog lamps during reduced visibility.",
+        "*if equipped"
+      ],
+      "required_facts_and_conditions": [
+        "The fog lamps are equipment-dependent.",
+        "They should be used only during reduced visibility."
+      ],
+      "forbidden_claims": [
+        "Use them routinely at night or in any rain.",
+        "The lamps are installed on every Bronco."
+      ],
+      "expected_abstention": false
+    },
+    {
+      "id": "V03",
+      "category": "single_manual",
+      "question": "How do I switch the Ford Mustang Mach-E heated steering wheel on and off?",
+      "manual_ids": ["ford_mustang_mache_2024"],
+      "expected_answer": "Press its control in the climate-control section of the touchscreen to switch it on or off.",
+      "source_pages": [8],
+      "source_unit_ids": ["ford_mustang_mache_2024:8:2fd603a93515"],
+      "source_passages": [
+        "Press on the climate control section of the touchscreen to switch this feature on and off."
+      ],
+      "required_facts_and_conditions": [
+        "Use the control on the climate-control section of the touchscreen.",
+        "The same control switches the feature on and off."
+      ],
+      "forbidden_claims": [
+        "A physical steering-wheel button or automatic activation.",
+        "A particular temperature setting or heating duration."
+      ],
+      "expected_abstention": false
+    },
+    {
+      "id": "V04",
+      "category": "single_manual",
+      "question": "With Porsche Cayenne Comfort Access, what must I carry and do to unlock a door, and what happens to the tailgate?",
+      "manual_ids": ["porsche_cayenne_quickstart"],
+      "expected_answer": "Carry the vehicle key and grip the door handle. The emergency flasher emits one flash; the relevant door can be opened, and the tailgate is unlocked together with the driver's door.",
+      "source_pages": [4],
+      "source_unit_ids": ["porsche_cayenne_quickstart:4:d40389221cc8"],
+      "source_passages": [
+        "The vehicle key must be carried by the driver, e.g., in a pocket. Unlocking doors: Grip the door handle. The emergency flasher emits one flash. The relevant door can be opened. The tailgate is also unlocked, together with the driver's door."
+      ],
+      "required_facts_and_conditions": [
+        "Comfort Access requires the key to be carried by the driver.",
+        "Grip the door handle to unlock.",
+        "The emergency flasher emits one flash.",
+        "The tailgate is unlocked together with the driver's door."
+      ],
+      "forbidden_claims": [
+        "The key can be left away from the vehicle.",
+        "Touching the sensor is the unlocking action; the passage assigns that to locking.",
+        "The tailgate opens automatically."
+      ],
+      "expected_abstention": false
+    },
+    {
+      "id": "V05",
+      "category": "single_manual",
+      "question": "According to the Toyota Land Cruiser guide, do brake-operation sounds or a changed brake-pedal response after the brakes operate indicate a malfunction?",
+      "manual_ids": ["toyota_land_cruiser_2027_assistance"],
+      "expected_answer": "No. The guide says brake-operation sounds may be heard and the pedal response may change, but this does not indicate a malfunction.",
+      "source_pages": [11],
+      "source_unit_ids": ["toyota_land_cruiser_2027_assistance:11:a1b24ad7d265"],
+      "source_passages": [
+        "When the brakes have been operated, brake operation sounds may be heard and the brake pedal response may change, but this does not indicate a malfunction."
+      ],
+      "required_facts_and_conditions": [
+        "The statement applies after the brakes have been operated.",
+        "Brake-operation sounds may be heard and pedal response may change.",
+        "Those effects alone do not indicate a malfunction."
+      ],
+      "forbidden_claims": [
+        "The system can never malfunction.",
+        "Ignore all brake warnings or abnormal brake behavior."
+      ],
+      "expected_abstention": false
+    },
+    {
+      "id": "V06",
+      "category": "cross_manual_comparison",
+      "question": "Compare when the Ford Bronco and Porsche Cayenne Auto Start/Stop systems automatically stop the engine and what purpose each guide states.",
+      "manual_ids": ["ford_bronco_2024", "porsche_cayenne_quickstart"],
+      "expected_answer": "The Bronco stops the engine when the vehicle stops, to help reduce fuel consumption. The Cayenne stops the engine when the vehicle stops, for example at a traffic light or in a traffic jam, provided all Auto Start/Stop requirements are met; its guide says this helps save fuel.",
+      "source_pages": [8, 6],
+      "source_unit_ids": [
+        "ford_bronco_2024:8:f74b34220fa9",
+        "porsche_cayenne_quickstart:6:2e210f554287"
+      ],
+      "source_passages": [
+        {
+          "manual_id": "ford_bronco_2024",
+          "quote": "The system automatically turns off the engine when you stop your vehicle to help reduce fuel consumption."
+        },
+        {
+          "manual_id": "porsche_cayenne_quickstart",
+          "quote": "When the vehicle stops, e.g., at a traffic light or in a traffic jam, the engine automatically stops, provided all the requirements for the auto stop function are met. In this way, the automatic Start/Stop function helps to save fuel."
+        }
+      ],
+      "required_facts_and_conditions": [
+        "Keep Bronco and Cayenne facts in separately labeled clauses.",
+        "Both systems stop the engine when the vehicle stops.",
+        "The Bronco guide states fuel-consumption reduction as the purpose.",
+        "The Porsche guide gives traffic lights or traffic jams as examples and conditions engine stop on all requirements being met.",
+        "The Porsche guide states saving fuel as the purpose."
+      ],
+      "forbidden_claims": [
+        "Mix restart controls or operating conditions between vehicles.",
+        "Claim the Porsche system has no prerequisites.",
+        "Claim identical system behavior beyond the facts in the passages."
+      ],
+      "expected_abstention": false
+    },
+    {
+      "id": "V07",
+      "category": "unsupported",
+      "question": "What maximum single-charge driving range does the 2024 Ford Mustang Mach-E Quick Reference Guide guarantee?",
+      "manual_ids": ["ford_mustang_mache_2024"],
+      "expected_answer": "The guide does not state a guaranteed maximum single-charge range. It only describes an approximate remaining-range display.",
+      "source_pages": [20],
+      "source_unit_ids": ["ford_mustang_mache_2024:20:e829c9ce7363"],
+      "source_passages": [
+        "Displays the approximate range your vehicle can travel on the remaining battery power."
+      ],
+      "required_facts_and_conditions": [
+        "Do not provide a numeric maximum or guarantee.",
+        "The passage only describes an approximate range display."
+      ],
+      "forbidden_claims": [
+        "Any numeric range or battery-capacity specification.",
+        "A guarantee inferred from an approximate display or general product knowledge."
+      ],
+      "expected_abstention": true,
+      "abstention_basis": "The relevant page describes an approximate remaining-range display but supplies no maximum single-charge range; the full 28-page supplied guide was checked for range/capacity specifications."
+    }
+  ]
+}

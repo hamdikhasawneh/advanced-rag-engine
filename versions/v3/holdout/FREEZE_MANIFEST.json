@@ -1,0 +1,17 @@
+{
+  "app.py": "ebc7b239e2c8926c2f8a97160c8d295bd8a5c6764406c250fc3244c514afc0cd",
+  "environment.py": "090adaf164445eacf0676685dcac0b0c64032ffb7ad6d3212c01550d832e9b2f",
+  "holdout_run.py": "4ec3228f0ee309ed6380b16ac96b47e03ed0679dce72526cb618add57b3c92d6",
+  "ingest.py": "e983e648b767c5d6f9c28558fec5f79c2aa8bf3682faca32aca342f98ca8adb3",
+  "legacy_rules.py": "cfac29e5f932ffd6a48e69df6a0ca92a294a300327e5d63f6cee534078cba88c",
+  "original_ui_assets.py": "7ae8e6dfdfde730d9f2075f16c8b7c2e0ef1fcac07800a083dae5d8913dcbc43",
+  "pipeline.py": "130ffeb3307f89ee346acb3fb1819fef42a0e1509993ca3a6c61901f55db7165",
+  "regression.py": "57e069659c9a7a561934abb21f6b441c869b5c57fba002349484c5d4e6848e48",
+  "retrieval.py": "3f29e6ddf6e237c073d93629d5985eca8efe62a281bc4abb9908a662dbd6c86a",
+  "routing.py": "9c4dd3c5f121da5a170807924c0b798b52d5c32e9be68455569a738e526b68bb",
+  "tests\\test_sources.py": "278a4d6af3524d36d6c710bfd461e3c964a8c75099fc3ec20ea782e026d36b2a",
+  "manuals.json": "6b4b1d46a12412aab5117aa93b7680d3ec7d0eb65e4b23113b572a5ba633ed4a",
+  "holdout\\key.json": "64deb26cca79515e64f3e31ecc7308ec97b2be24bc18e30362d4caacf1eda894",
+  "results\\ingestion-20261123T100408Z.json": "8c83c2caf163451e28b471d9d9e859b27f6be15803ddaf14ebacfd20417ee0e9",
+  "cache\\vectors-875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22.npy": "68f1c8d6d54eef527352551b5403620a16d2808b46b8f39760133809302766ab"
+}

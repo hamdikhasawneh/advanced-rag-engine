@@ -1,0 +1,38 @@
+{
+  "holdout_id": "v2-natural-language-five-manual-7",
+  "question_key_sha256": "1b8535fb6910e8ba97d592ff320b0c55aab68b7f133d81f72ba583f688e8bf39",
+  "implementation_sha256": {
+    "README.md": "0d6ad64e45ddfd2435c1b28528a16ffc12c09439df678ede6a5d61ba26d39d97",
+    "app.py": "378ed56cf7337319c6ec90114509e363508a2d6388e364b823f742ba77f9789c",
+    "environment.py": "090adaf164445eacf0676685dcac0b0c64032ffb7ad6d3212c01550d832e9b2f",
+    "ingest.py": "e983e648b767c5d6f9c28558fec5f79c2aa8bf3682faca32aca342f98ca8adb3",
+    "legacy_rules.py": "cfac29e5f932ffd6a48e69df6a0ca92a294a300327e5d63f6cee534078cba88c",
+    "manuals.json": "6b4b1d46a12412aab5117aa93b7680d3ec7d0eb65e4b23113b572a5ba633ed4a",
+    "original_ui_assets.py": "7ae8e6dfdfde730d9f2075f16c8b7c2e0ef1fcac07800a083dae5d8913dcbc43",
+    "pipeline.py": "30888089eb5b9e52489763ea61cb09f213833459c32a9dc55c6df55537aaad97",
+    "retrieval.py": "f4d04eb5b9765def5ba8b77a1b5d99024a3707ed82fee2cc279e6059ea5cd239",
+    "routing.py": "9c4dd3c5f121da5a170807924c0b798b52d5c32e9be68455569a738e526b68bb",
+    "tests/run_holdout.py": "65c623ef333729fb6d67ae32efecab74f8898b5ed3250a1e3daba655ff83557c",
+    "tests/run_regressions.py": "1cdc0420de4702bf08efb3e54980bb9f83ba8bb14dff0916d982e72cc19d77ed",
+    "tests/test_pipeline.py": "20d46745982fb64f8745d3d20bd2092b3b74f713bc8e5f429a3a41b440bed596"
+  },
+  "source_corpus_sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22",
+  "model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "configuration": {
+    "pipeline_version": "qwen-grounded-claims-2",
+    "endpoint": "http://127.0.0.1:11434",
+    "prompt_sha256": "2a4f9454c4df330465c03a5f4b4105ffc1577473ffc51a933c9057cf81a65dfb",
+    "options": {
+      "temperature": 0,
+      "num_ctx": 4096,
+      "num_thread": 6,
+      "num_batch": 128,
+      "num_predict": 700
+    },
+    "retrieval": "Local pinned all-MiniLM-L6-v2 + ms-marco-MiniLM-L-6-v2; shared corpus and local caches"
+  },
+  "freeze_note": "Question wording and source-based answer key validated against cited PDF pages before chatbot inference; no changes after this manifest."
+}

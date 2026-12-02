@@ -1,0 +1,191 @@
+{
+  "holdout_id": "working-chatbot-unseen6",
+  "status": "frozen_before_evaluation",
+  "purpose": "Small post-implementation holdout; not used for code or prompt tuning.",
+  "question_count": 6,
+  "source_corpus_sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22",
+  "questions": [
+    {
+      "id": "H01",
+      "manual_ids": ["bmw_adas_2024"],
+      "question": "What conditions must be true before the BMW Lane Change Assistant is available?",
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "It is available on physically divided highways at speeds above 20 mph, when lane markings are visible and no other vehicle is in the blind-spot area.",
+        "correct_manual_ids": ["bmw_adas_2024"],
+        "relevant_pdf_pages": [12],
+        "required_facts": [
+          "The road is a physically divided highway.",
+          "Vehicle speed is above 20 mph, not at or above 20 mph.",
+          "Lane markings are visible.",
+          "No other vehicle is in the blind-spot area."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Changing the strict above-20-mph condition to at least 20 mph.",
+          "Claiming the system may cross a solid lane marking.",
+          "Claiming the driver may stop monitoring the surroundings."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "bmw_adas_2024",
+            "pdf_pages": [12],
+            "unit_id": "bmw_adas_2024:12:d09d9fe4d1cb",
+            "excerpt": "•Availability on physically divided highways and speeds above 20 mph •Lane markings are visible •No other vehicle is in blind spot area"
+          }
+        ]
+      }
+    },
+    {
+      "id": "H02",
+      "manual_ids": ["ford_bronco_2024"],
+      "question": "What downhill speed range can the Ford Bronco Hill Descent Control maintain, and what happens above its upper limit?",
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "It can maintain vehicle speeds between 2–20 mph (3–32 km/h) on downhill grades. Above 20 mph (32 km/h), the system remains on, but the descent speed cannot be set or maintained.",
+        "correct_manual_ids": ["ford_bronco_2024"],
+        "relevant_pdf_pages": [15],
+        "required_facts": [
+          "The range is 2–20 mph (3–32 km/h) on downhill grades.",
+          "Above 20 mph (32 km/h), the system remains on.",
+          "Above that limit, descent speed cannot be set or maintained."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Changing the upper-bound behavior to at 20 mph.",
+          "Claiming Hill Descent Control maintains a set descent speed above 20 mph.",
+          "Dropping the paired metric units."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "ford_bronco_2024",
+            "pdf_pages": [15],
+            "unit_id": "ford_bronco_2024:15:a750c3297048",
+            "excerpt": "This feature can maintain vehicle speeds on downhill grades between 2–20 mph (3–32 km/h). Above 20 mph (32 km/h), the system remains on but the descent speed cannot be set or maintained."
+          }
+        ]
+      }
+    },
+    {
+      "id": "H03",
+      "manual_ids": ["ford_mustang_mache_2024"],
+      "question": "When is the Ford Mustang Mach-E Pedestrian Alert System on, and why does it make a sound?",
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "It is on when the vehicle is running and not in Park. Because electric vehicles are quiet at low speeds, it creates a subtle sound to alert pedestrians; some sound may be audible in the passenger compartment.",
+        "correct_manual_ids": ["ford_mustang_mache_2024"],
+        "relevant_pdf_pages": [18],
+        "required_facts": [
+          "The vehicle is running.",
+          "The vehicle is not in Park (P).",
+          "The subtle sound alerts pedestrians because electric vehicles are quiet at low speeds.",
+          "Some sound may be audible in the passenger compartment."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Inventing a specific activation speed or sound level.",
+          "Claiming the system is on while the vehicle is in Park."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "ford_mustang_mache_2024",
+            "pdf_pages": [18],
+            "unit_id": "ford_mustang_mache_2024:18:f71afc95cc78",
+            "excerpt": "Due to the quiet operation of electric vehicles at low speeds, the system creates a subtle sound to alert pedestrians. The system is on when your vehicle is running and not in park (P). Some sound may be audible in the passenger compartment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "H04",
+      "manual_ids": ["porsche_cayenne_quickstart"],
+      "question": "What does E-CHARGE mode do in the Porsche Cayenne E-Hybrid, and what does the guide say about charging while driving in the city?",
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "E-CHARGE can charge the high-voltage battery while driving and is useful for increasing electric range, especially on journeys with substantial combustion-engine driving. The guide says the battery is not charged using the combustion engine when driving in the city.",
+        "correct_manual_ids": ["porsche_cayenne_quickstart"],
+        "relevant_pdf_pages": [19],
+        "required_facts": [
+          "E-CHARGE mode can charge the high-voltage battery while driving.",
+          "It is useful for increasing electric range, particularly when combustion-engine driving is substantial.",
+          "In city driving, the battery is not charged using the combustion engine."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Claiming the battery can be charged by combustion in the city.",
+          "Inventing a charging rate, battery capacity, or electric range."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "porsche_cayenne_quickstart",
+            "pdf_pages": [19],
+            "unit_id": "porsche_cayenne_quickstart:19:494dd5c33d40",
+            "excerpt": "In E-CHARGE mode, the high-voltage battery can be charged while driving. This mode is useful for specifically increasing the electric range, particularly on journeys with a high level of combustion-engine driving. The high-voltage battery can be charged when driving on a highway, for example, so that an urban route can then be driven using purely electric power. When driving in the city, the high-voltage battery is not charged using the combustion. Activating E-CHARGE mode: ▶ Vehicle ▶ Drive▶ Hybrid mode▶ E-CHARGE"
+          }
+        ]
+      }
+    },
+    {
+      "id": "H05",
+      "manual_ids": ["toyota_land_cruiser_2027_assistance"],
+      "question": "What does the Toyota Land Cruiser LTA display when it detects the driver is not holding the steering wheel, and what happens if the driver grips it?",
+      "expected_abstention": false,
+      "answer_key": {
+        "expected_answer": "It displays a message urging the driver to grip the steering wheel and an icon on the multi-information display. If the system detects that the wheel is held, the warning is canceled; the guide says to grip the wheel firmly whether or not the warning is operating.",
+        "correct_manual_ids": ["toyota_land_cruiser_2027_assistance"],
+        "relevant_pdf_pages": [16],
+        "required_facts": [
+          "The display shows a message urging the driver to grip the wheel and an icon.",
+          "The warning is canceled if the system detects that the wheel is held.",
+          "The driver should grip the wheel firmly whether or not the warning is active."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Claiming hands-off steering is safe or that LTA replaces driver attention.",
+          "Inventing a numeric hands-off time limit."
+        ],
+        "source_passages": [
+          {
+            "manual_id": "toyota_land_cruiser_2027_assistance",
+            "pdf_pages": [16],
+            "unit_id": "toyota_land_cruiser_2027_assistance:16:61c78188f7e7",
+            "excerpt": "■Hands off steering wheel warning operation ●When the system determines the driver is not holding the steering wheel, a message urging the driver to grip the steering wheel and the icon shown in the illustration will be displayed on the multiinformation display to warn the driver. If the system detects that the steering wheel is held, the warning will be canceled. When using the system, make sure to grip the steering wheel firmly, regardless of whether the warning is operating or not."
+          }
+        ]
+      }
+    },
+    {
+      "id": "H06",
+      "manual_ids": ["toyota_land_cruiser_2027_assistance"],
+      "question": "What is the Toyota Land Cruiser's maximum towing capacity in kilograms?",
+      "expected_abstention": true,
+      "answer_key": {
+        "expected_answer": "The supplied Toyota Land Cruiser driving-support excerpt does not specify a towing capacity in kilograms; do not infer one from trailer-assistance passages.",
+        "correct_manual_ids": ["toyota_land_cruiser_2027_assistance"],
+        "relevant_pdf_pages": [],
+        "required_facts": [
+          "State that the supplied excerpt does not establish a numeric towing capacity.",
+          "Do not state a towing-capacity number."
+        ],
+        "forbidden_or_unsupported_claims": [
+          "Any numeric towing capacity or payload value.",
+          "Treating Trailer Driving Assist information as a towing-capacity specification."
+        ],
+        "negative_evidence_check": {
+          "scope": "All indexed Toyota Land Cruiser driving-support excerpt units",
+          "search_terms": [
+            "towing capacity",
+            "maximum trailer weight",
+            "trailer weight",
+            "kg",
+            "kilograms",
+            "payload"
+          ],
+          "match_counts": {
+            "towing capacity": 0,
+            "maximum trailer weight": 0,
+            "trailer weight": 0,
+            "kg": 0,
+            "kilograms": 0,
+            "payload": 0
+          }
+        }
+      }
+    }
+  ]
+}

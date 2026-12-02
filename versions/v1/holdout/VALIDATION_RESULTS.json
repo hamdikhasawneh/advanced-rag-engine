@@ -1,0 +1,454 @@
+{
+  "holdout_id": "working-chatbot-unseen6",
+  "created_utc": "2026-11-23T13:44:50.532433+00:00",
+  "question_key_sha256": "219cbf0d77a388035ab66368b192a56cdc960acc7b714cad40fdf4b39545b87b",
+  "freeze_manifest_sha256": "00e4a876ec6cbb0cb46fd4c0f7982bcc9a337c178785185552e6a321ca00dc24",
+  "implementation_sha256": "21e1aebc88bcf34627785c7d8b14d6eb1871183986a2eec4450f9c29dab75cde",
+  "corpus_sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22",
+  "model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "configuration": {
+    "pipeline_version": "evidence-quoted-qwen-1",
+    "selector_prompt_sha256": "60583f11f701fca0ea50dada4dd096105bf03ac91ff134bfd28bb468e8a0cb7d",
+    "selector_options": {
+      "temperature": 0,
+      "num_ctx": 4096,
+      "num_thread": 6,
+      "num_batch": 128,
+      "num_predict": 500
+    },
+    "model_calls": "One local Ollama source-selection call per question when retrieval has evidence; no Qwen answer generation.",
+    "retrieval": "Shared cached MiniLM semantic vectors plus BM25, reciprocal-rank fusion, document-aware MiniLM cross-encoder; existing pinned local snapshots.",
+    "passage_limit_per_manual": 3,
+    "quote_policy": "Only indexed source text is quoted in final answers; citations are generated from source provenance.",
+    "model_downloads": false,
+    "ollama_configuration_changes": false
+  },
+  "question_count": 6,
+  "inference_call_count": 6,
+  "median_latency_seconds": 9.59090524999192,
+  "outcome_counts": {
+    "expected_source_not_selected": 1,
+    "source_complete": 3,
+    "partial_or_citation_failure": 1,
+    "correct_abstention": 1
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "category": null,
+      "question": "What conditions must be true before the BMW Lane Change Assistant is available?",
+      "expected_manual_ids": [
+        "bmw_adas_2024"
+      ],
+      "routed_manual_ids": [
+        "bmw_adas_2024"
+      ],
+      "expected_answer": "It is available on physically divided highways at speeds above 20 mph, when lane markings are visible and no other vehicle is in the blind-spot area.",
+      "answer": "### BMW\n\nThe following passage is quoted from the supplied guide:\n\n> **Section:** HIGHWAY ASSISTANT. / Prerequisites:\n\n> •Conditions must be appropriate (i.e., visible lane markings, adequate lane width, no inclement weather conditions) •The vehicle must be located in an area with sufficient cellular connectivity •User must have an active ConnectedDrive contract linked to the vehicle •The Data Privacy setting is turned on. For more information, visit faq.bmwusa.com and search “Highway Assistant” •The steering wheel light elements must be enabled in the settings, see Assisted Driving Mode Plus page •Assisted Driving Plus must be enabled in the settings menu, see Assisted Driving Mode Plus page In the navigation menu under Suggestions > Availability Map you can see the roads highlighted in green where Highway Assistant is available.\n\n**Source:** BMW Driver Assistance Guide (2024) — PDF page 9\n\n> **Section:** TRAFFIC JAM ASSISTANT. / Prerequisites:\n\n> •Feature available on controlled access highways and at speeds up to 40 mph •Conditions must be appropriate (i.e., visible lane markings, adequate lane width, no inclement weather conditions) •A vehicle in close proximity ahead •The steering wheel light elements must be enabled in the settings, see Assisted Driving Mode Plus page •Assisted Driving Plus must be enabled in the settings menu, see Assisted Driving Mode Plus page\n\n**Source:** BMW Driver Assistance Guide (2024) — PDF page 10\n\n> **Section:** LANE CHANGE ASSISTANT. / Performing a lane change:\n\n> Lane Change Assistant is only available when using Assisted Driving or Assisted Driving Plus modes. To perform a lane change maneuver, move the indicator lever in the desired direction.\n\n**Source:** BMW Driver Assistance Guide (2024) — PDF page 12",
+      "status": "verified_source_excerpt",
+      "outcome": "expected_source_not_selected",
+      "failure_cause": "retrieval",
+      "expected_source_units": [
+        "bmw_adas_2024:12:d09d9fe4d1cb"
+      ],
+      "selected_source_units": [
+        "bmw_adas_2024:10:71cfd2605555",
+        "bmw_adas_2024:12:eccdea516557",
+        "bmw_adas_2024:9:24c11ff5e96c"
+      ],
+      "expected_source_units_found": [],
+      "citations": [
+        {
+          "manual_id": "bmw_adas_2024",
+          "manual_name": "BMW Driver Assistance Guide (2024)",
+          "source_id": "E1",
+          "unit_id": "bmw_adas_2024:9:24c11ff5e96c",
+          "pdf_pages": [
+            9
+          ],
+          "verbatim_quote": "•Conditions must be appropriate (i.e., visible lane markings, adequate lane width, no inclement weather conditions) •The vehicle must be located in an area with sufficient cellular connectivity •User must have an active ConnectedDrive contract linked to the vehicle •The Data Privacy setting is turned on. For more information, visit faq.bmwusa.com and search “Highway Assistant” •The steering wheel light elements must be enabled in the settings, see Assisted Driving Mode Plus page •Assisted Driving Plus must be enabled in the settings menu, see Assisted Driving Mode Plus page In the navigation menu under Suggestions > Availability Map you can see the roads highlighted in green where Highway Assistant is available.",
+          "quote_sha256": "e45e03c6ad9020db33b409952c1323248c6cda189be590bcffb3145ab022af18"
+        },
+        {
+          "manual_id": "bmw_adas_2024",
+          "manual_name": "BMW Driver Assistance Guide (2024)",
+          "source_id": "E2",
+          "unit_id": "bmw_adas_2024:10:71cfd2605555",
+          "pdf_pages": [
+            10
+          ],
+          "verbatim_quote": "•Feature available on controlled access highways and at speeds up to 40 mph •Conditions must be appropriate (i.e., visible lane markings, adequate lane width, no inclement weather conditions) •A vehicle in close proximity ahead •The steering wheel light elements must be enabled in the settings, see Assisted Driving Mode Plus page •Assisted Driving Plus must be enabled in the settings menu, see Assisted Driving Mode Plus page",
+          "quote_sha256": "469b82c40731f2e3ef510bca4b7a9ee15755042b94e4d5720e81522e09ebe029"
+        },
+        {
+          "manual_id": "bmw_adas_2024",
+          "manual_name": "BMW Driver Assistance Guide (2024)",
+          "source_id": "E3",
+          "unit_id": "bmw_adas_2024:12:eccdea516557",
+          "pdf_pages": [
+            12
+          ],
+          "verbatim_quote": "Lane Change Assistant is only available when using Assisted Driving or Assisted Driving Plus modes. To perform a lane change maneuver, move the indicator lever in the desired direction.",
+          "quote_sha256": "54f7e825cd013f164ba2bbfb059bebd976c0f6d6c0786796b1f9650e3e6854b9"
+        }
+      ],
+      "citation_checks": [
+        {
+          "manual_matches_key": true,
+          "pages_match_key": false,
+          "quote_is_verbatim": true
+        },
+        {
+          "manual_matches_key": true,
+          "pages_match_key": false,
+          "quote_is_verbatim": true
+        },
+        {
+          "manual_matches_key": true,
+          "pages_match_key": true,
+          "quote_is_verbatim": true
+        }
+      ],
+      "latency_seconds": 20.31031209998764,
+      "retrieval_seconds": 0.35532879999664146,
+      "verification_seconds": 0.0,
+      "inference_calls": [
+        {
+          "stage": "source_selection",
+          "seconds": 19.950749099996756,
+          "model": "qwen2.5:3b",
+          "prompt_eval_count": 718,
+          "eval_count": 44,
+          "done_reason": "stop",
+          "prompt_sha256": "78b0cc1a2a12769d70b14de6fffdb69a2d68a2a3113f970845d7a408348f9a98",
+          "response_sha256": "8fc65d8de3ae0226b9fd7fcfca754edda62b691359592542ac6e861d5ecc7048"
+        }
+      ],
+      "inference_call_count": 1,
+      "pipeline_record_sha256": "7fdf76006541b4490ea0994a51212b33e9a445466f7c667bc171a911b8993b70"
+    },
+    {
+      "id": "H02",
+      "category": null,
+      "question": "What downhill speed range can the Ford Bronco Hill Descent Control maintain, and what happens above its upper limit?",
+      "expected_manual_ids": [
+        "ford_bronco_2024"
+      ],
+      "routed_manual_ids": [
+        "ford_bronco_2024"
+      ],
+      "expected_answer": "It can maintain vehicle speeds between 2–20 mph (3–32 km/h) on downhill grades. Above 20 mph (32 km/h), the system remains on, but the descent speed cannot be set or maintained.",
+      "answer": "### Ford Bronco\n\nThe following passage is quoted from the supplied guide:\n\n> **Section:** HILL DESCENT CONTROL\n\n> This feature can maintain vehicle speeds on downhill grades between 2–20 mph (3–32 km/h). Above 20 mph (32 km/h), the system remains on but the descent speed cannot be set or maintained. To switch this feature on and set the descent speed, do the following: 1. Press the hill descent button in the console mounted G.O.A.T. MODES control. An indicator illuminates in the instrument cluster when the system is active. 2. To increase or decrease the descent speed, press the accelerator or brake pedal, or use the SET + and SET - buttons on the steering wheel. Once you reach the preferred speed, remove your feet from the pedals. For more detailed information, refer to your Owner’s Manual.\n\n**Source:** Ford Bronco 2024 Quick Reference Guide — PDF page 15",
+      "status": "verified_source_excerpt",
+      "outcome": "source_complete",
+      "failure_cause": null,
+      "expected_source_units": [
+        "ford_bronco_2024:15:a750c3297048"
+      ],
+      "selected_source_units": [
+        "ford_bronco_2024:15:a750c3297048"
+      ],
+      "expected_source_units_found": [
+        "ford_bronco_2024:15:a750c3297048"
+      ],
+      "citations": [
+        {
+          "manual_id": "ford_bronco_2024",
+          "manual_name": "Ford Bronco 2024 Quick Reference Guide",
+          "source_id": "E1",
+          "unit_id": "ford_bronco_2024:15:a750c3297048",
+          "pdf_pages": [
+            15
+          ],
+          "verbatim_quote": "This feature can maintain vehicle speeds on downhill grades between 2–20 mph (3–32 km/h). Above 20 mph (32 km/h), the system remains on but the descent speed cannot be set or maintained. To switch this feature on and set the descent speed, do the following: 1. Press the hill descent button in the console mounted G.O.A.T. MODES control. An indicator illuminates in the instrument cluster when the system is active. 2. To increase or decrease the descent speed, press the accelerator or brake pedal, or use the SET + and SET - buttons on the steering wheel. Once you reach the preferred speed, remove your feet from the pedals. For more detailed information, refer to your Owner’s Manual.",
+          "quote_sha256": "30564241f46b97f161fa94b9d0758494e45a085e9dfc7f5f34194708f00a59f3"
+        }
+      ],
+      "citation_checks": [
+        {
+          "manual_matches_key": true,
+          "pages_match_key": true,
+          "quote_is_verbatim": true
+        }
+      ],
+      "latency_seconds": 5.382975499989698,
+      "retrieval_seconds": 0.10422549999202602,
+      "verification_seconds": 0.0,
+      "inference_calls": [
+        {
+          "stage": "source_selection",
+          "seconds": 5.277471000008518,
+          "model": "qwen2.5:3b",
+          "prompt_eval_count": 366,
+          "eval_count": 38,
+          "done_reason": "stop",
+          "prompt_sha256": "4e00af6f749cd8b80867c9e2fe60a8646e7ddb9b4e4360525f5927d6e4f1cf43",
+          "response_sha256": "fb8f3853de39f3a9eee85398cbde48459f64d84d8619dd147b2460f74cdf284a"
+        }
+      ],
+      "inference_call_count": 1,
+      "pipeline_record_sha256": "fbf8a14fb4e43b2bc2ebb09d5e90e77be6bfe4e2b29e367d141dae9b18a71dc6"
+    },
+    {
+      "id": "H03",
+      "category": null,
+      "question": "When is the Ford Mustang Mach-E Pedestrian Alert System on, and why does it make a sound?",
+      "expected_manual_ids": [
+        "ford_mustang_mache_2024"
+      ],
+      "routed_manual_ids": [
+        "ford_mustang_mache_2024"
+      ],
+      "expected_answer": "It is on when the vehicle is running and not in Park. Because electric vehicles are quiet at low speeds, it creates a subtle sound to alert pedestrians; some sound may be audible in the passenger compartment.",
+      "answer": "### Ford Mustang Mach-E\n\nThe following passage is quoted from the supplied guide:\n\n> **Section:** PEDESTRIAN ALERT SYSTEM\n\n> Due to the quiet operation of electric vehicles at low speeds, the system creates a subtle sound to alert pedestrians. The system is on when your vehicle is running and not in park (P). Some sound may be audible in the passenger compartment.\n\n**Source:** Ford Mustang Mach-E 2024 Quick Reference Guide — PDF page 18",
+      "status": "verified_source_excerpt",
+      "outcome": "source_complete",
+      "failure_cause": null,
+      "expected_source_units": [
+        "ford_mustang_mache_2024:18:f71afc95cc78"
+      ],
+      "selected_source_units": [
+        "ford_mustang_mache_2024:18:f71afc95cc78"
+      ],
+      "expected_source_units_found": [
+        "ford_mustang_mache_2024:18:f71afc95cc78"
+      ],
+      "citations": [
+        {
+          "manual_id": "ford_mustang_mache_2024",
+          "manual_name": "Ford Mustang Mach-E 2024 Quick Reference Guide",
+          "source_id": "E1",
+          "unit_id": "ford_mustang_mache_2024:18:f71afc95cc78",
+          "pdf_pages": [
+            18
+          ],
+          "verbatim_quote": "Due to the quiet operation of electric vehicles at low speeds, the system creates a subtle sound to alert pedestrians. The system is on when your vehicle is running and not in park (P). Some sound may be audible in the passenger compartment.",
+          "quote_sha256": "6cb018a5fc6e65fb2709cc604fe9e2e3f888b9c1f2b808eb3942caabeb6bf679"
+        }
+      ],
+      "citation_checks": [
+        {
+          "manual_matches_key": true,
+          "pages_match_key": true,
+          "quote_is_verbatim": true
+        }
+      ],
+      "latency_seconds": 4.171155899995938,
+      "retrieval_seconds": 0.07439589999557938,
+      "verification_seconds": 0.0,
+      "inference_calls": [
+        {
+          "stage": "source_selection",
+          "seconds": 4.0956588000117335,
+          "model": "qwen2.5:3b",
+          "prompt_eval_count": 262,
+          "eval_count": 40,
+          "done_reason": "stop",
+          "prompt_sha256": "84e9911fcbe4d4b5815417fdc333d87490093d067d2c8eac91e3b56150df0c78",
+          "response_sha256": "9e93871796ccb62f8de7d3e3c06a44c539fa49482b8a1921d17e7fd46a7fd91a"
+        }
+      ],
+      "inference_call_count": 1,
+      "pipeline_record_sha256": "e768291134646183635079a42ec3d2b990ddce404be3967fadfd408e31a5c08e"
+    },
+    {
+      "id": "H04",
+      "category": null,
+      "question": "What does E-CHARGE mode do in the Porsche Cayenne E-Hybrid, and what does the guide say about charging while driving in the city?",
+      "expected_manual_ids": [
+        "porsche_cayenne_quickstart"
+      ],
+      "routed_manual_ids": [
+        "porsche_cayenne_quickstart"
+      ],
+      "expected_answer": "E-CHARGE can charge the high-voltage battery while driving and is useful for increasing electric range, especially on journeys with substantial combustion-engine driving. The guide says the battery is not charged using the combustion engine when driving in the city.",
+      "answer": "### Porsche Cayenne\n\nThe following passage is quoted from the supplied guide:\n\n> **Section:** What do I need to know about the different E-Hybrid driving modes? / E-CHARGE Mode\n\n> In E-CHARGE mode, the high-voltage battery can be charged while driving. This mode is useful for specifically increasing the electric range, particularly on journeys with a high level of combustion-engine driving. The high-voltage battery can be charged when driving on a highway, for example, so that an urban route can then be driven using purely electric power. When driving in the city, the high-voltage battery is not charged using the combustion. Activating E-CHARGE mode: ▶ Vehicle ▶ Drive▶ Hybrid mode▶ E-CHARGE\n\n**Source:** Porsche Cayenne Quick Start Guide — PDF page 19",
+      "status": "verified_source_excerpt",
+      "outcome": "source_complete",
+      "failure_cause": null,
+      "expected_source_units": [
+        "porsche_cayenne_quickstart:19:494dd5c33d40"
+      ],
+      "selected_source_units": [
+        "porsche_cayenne_quickstart:19:494dd5c33d40"
+      ],
+      "expected_source_units_found": [
+        "porsche_cayenne_quickstart:19:494dd5c33d40"
+      ],
+      "citations": [
+        {
+          "manual_id": "porsche_cayenne_quickstart",
+          "manual_name": "Porsche Cayenne Quick Start Guide",
+          "source_id": "E1",
+          "unit_id": "porsche_cayenne_quickstart:19:494dd5c33d40",
+          "pdf_pages": [
+            19
+          ],
+          "verbatim_quote": "In E-CHARGE mode, the high-voltage battery can be charged while driving. This mode is useful for specifically increasing the electric range, particularly on journeys with a high level of combustion-engine driving. The high-voltage battery can be charged when driving on a highway, for example, so that an urban route can then be driven using purely electric power. When driving in the city, the high-voltage battery is not charged using the combustion. Activating E-CHARGE mode: ▶ Vehicle ▶ Drive▶ Hybrid mode▶ E-CHARGE",
+          "quote_sha256": "ba6786a222317369a13e267838ea2dd5f5508cf7e3aff70da5e36ee49b5f2eda"
+        }
+      ],
+      "citation_checks": [
+        {
+          "manual_matches_key": true,
+          "pages_match_key": true,
+          "quote_is_verbatim": true
+        }
+      ],
+      "latency_seconds": 8.269426699989708,
+      "retrieval_seconds": 0.3886278999998467,
+      "verification_seconds": 0.0,
+      "inference_calls": [
+        {
+          "stage": "source_selection",
+          "seconds": 7.878604200013797,
+          "model": "qwen2.5:3b",
+          "prompt_eval_count": 572,
+          "eval_count": 33,
+          "done_reason": "stop",
+          "prompt_sha256": "f5b27b7aadc41a3f5dc565acbb6bd49a82f2e4f7a09b9ad31299bd5af1b39eda",
+          "response_sha256": "38ccb6e7d6200828437329e68465c59772811a93911f23a25289afb36663eb57"
+        }
+      ],
+      "inference_call_count": 1,
+      "pipeline_record_sha256": "ab8ceb1522fa3da0b33925d298f3826ec9bdc69af6861c6840a4a888b3144f2b"
+    },
+    {
+      "id": "H05",
+      "category": null,
+      "question": "What does the Toyota Land Cruiser LTA display when it detects the driver is not holding the steering wheel, and what happens if the driver grips it?",
+      "expected_manual_ids": [
+        "toyota_land_cruiser_2027_assistance"
+      ],
+      "routed_manual_ids": [
+        "toyota_land_cruiser_2027_assistance"
+      ],
+      "expected_answer": "It displays a message urging the driver to grip the steering wheel and an icon on the multi-information display. If the system detects that the wheel is held, the warning is canceled; the guide says to grip the wheel firmly whether or not the warning is operating.",
+      "answer": "### Toyota Land Cruiser\n\nThe following passage is quoted from the supplied guide:\n\n> **Section:** LTA (Lane Tracing Assist)\n\n> ■Hands off steering wheel warning operation ●When the system determines the driver is not holding the steering wheel, a message urging the driver to grip the steering wheel and the icon shown in the illustration will be displayed on the multiinformation display to warn the driver. If the system detects that the steering wheel is held, the warning will be canceled. When using the system, make sure to grip the steering wheel firmly, regardless of whether the warning is operating or not.\n\n**Source:** Toyota Land Cruiser 2027 - Driving Support Excerpt — PDF page 16\n\n> **Section:** LTA (Lane Tracing Assist)\n\n> If the system determines that the steering wheel has not been operated for a certain amount of time or the steering wheel is not being firmly gripped, the driver will be alerted and this function will be temporarily canceled.\n\n**Source:** Toyota Land Cruiser 2027 - Driving Support Excerpt — PDF page 14\n\n> **Section:** LTA (Lane Tracing Assist)\n\n> ■Situations in which the hands off steering wheel warning may not operate properly ●Depending on the condition of the vehicle, handle control condition and road surface, the warning function may not operate. ●Vehicles with LCA: In the following situations, the system may not be able to detect when the driver’s hands are off the steering wheel. • When a steering wheel cover is installed • When the driver is wearing gloves • When foreign matter is attached to the steering wheel • When the driver is gripping the wood trim, seam of the leather, spokes, or other part of the steering wheel that does not have sensors ●Vehicles with LCA: In the following situations, the hands off steering wheel warning may not operate and the LTA function may continue operating even though the driver’s hands are off the steering wheel: • When something other than a hand is contacting the steering wheel • When a wide object or arms are held across the steering wheel\n\n**Source:** Toyota Land Cruiser 2027 - Driving Support Excerpt — PDF page 16",
+      "status": "verified_source_excerpt",
+      "outcome": "partial_or_citation_failure",
+      "failure_cause": "citation_or_output",
+      "expected_source_units": [
+        "toyota_land_cruiser_2027_assistance:16:61c78188f7e7"
+      ],
+      "selected_source_units": [
+        "toyota_land_cruiser_2027_assistance:14:255fbbf8d9d9",
+        "toyota_land_cruiser_2027_assistance:16:2244a7891d81",
+        "toyota_land_cruiser_2027_assistance:16:61c78188f7e7"
+      ],
+      "expected_source_units_found": [
+        "toyota_land_cruiser_2027_assistance:16:61c78188f7e7"
+      ],
+      "citations": [
+        {
+          "manual_id": "toyota_land_cruiser_2027_assistance",
+          "manual_name": "Toyota Land Cruiser 2027 - Driving Support Excerpt",
+          "source_id": "E1",
+          "unit_id": "toyota_land_cruiser_2027_assistance:16:61c78188f7e7",
+          "pdf_pages": [
+            16
+          ],
+          "verbatim_quote": "■Hands off steering wheel warning operation ●When the system determines the driver is not holding the steering wheel, a message urging the driver to grip the steering wheel and the icon shown in the illustration will be displayed on the multiinformation display to warn the driver. If the system detects that the steering wheel is held, the warning will be canceled. When using the system, make sure to grip the steering wheel firmly, regardless of whether the warning is operating or not.",
+          "quote_sha256": "7300c0a62a40bb465722f54bd6538ed31be79560c489cc68d278d3333cc4ec62"
+        },
+        {
+          "manual_id": "toyota_land_cruiser_2027_assistance",
+          "manual_name": "Toyota Land Cruiser 2027 - Driving Support Excerpt",
+          "source_id": "E2",
+          "unit_id": "toyota_land_cruiser_2027_assistance:14:255fbbf8d9d9",
+          "pdf_pages": [
+            14
+          ],
+          "verbatim_quote": "If the system determines that the steering wheel has not been operated for a certain amount of time or the steering wheel is not being firmly gripped, the driver will be alerted and this function will be temporarily canceled.",
+          "quote_sha256": "e08f471cdefae585465aff1578e5a61b5c7a9c498f3ff089542279a2d62ede91"
+        },
+        {
+          "manual_id": "toyota_land_cruiser_2027_assistance",
+          "manual_name": "Toyota Land Cruiser 2027 - Driving Support Excerpt",
+          "source_id": "E3",
+          "unit_id": "toyota_land_cruiser_2027_assistance:16:2244a7891d81",
+          "pdf_pages": [
+            16
+          ],
+          "verbatim_quote": "■Situations in which the hands off steering wheel warning may not operate properly ●Depending on the condition of the vehicle, handle control condition and road surface, the warning function may not operate. ●Vehicles with LCA: In the following situations, the system may not be able to detect when the driver’s hands are off the steering wheel. • When a steering wheel cover is installed • When the driver is wearing gloves • When foreign matter is attached to the steering wheel • When the driver is gripping the wood trim, seam of the leather, spokes, or other part of the steering wheel that does not have sensors ●Vehicles with LCA: In the following situations, the hands off steering wheel warning may not operate and the LTA function may continue operating even though the driver’s hands are off the steering wheel: • When something other than a hand is contacting the steering wheel • When a wide object or arms are held across the steering wheel",
+          "quote_sha256": "b63dadb7d41a10647446770dcf7e7efd74b8c88f93e0b12edbb66ed804ddbcb7"
+        }
+      ],
+      "citation_checks": [
+        {
+          "manual_matches_key": true,
+          "pages_match_key": true,
+          "quote_is_verbatim": true
+        },
+        {
+          "manual_matches_key": true,
+          "pages_match_key": false,
+          "quote_is_verbatim": true
+        },
+        {
+          "manual_matches_key": true,
+          "pages_match_key": true,
+          "quote_is_verbatim": true
+        }
+      ],
+      "latency_seconds": 10.957722599996487,
+      "retrieval_seconds": 0.4173131999996258,
+      "verification_seconds": 0.0,
+      "inference_calls": [
+        {
+          "stage": "source_selection",
+          "seconds": 10.536974000002374,
+          "model": "qwen2.5:3b",
+          "prompt_eval_count": 707,
+          "eval_count": 48,
+          "done_reason": "stop",
+          "prompt_sha256": "dabc824ccf7d119fbc9a2fdc65d7fe17f2fe4fc83e32964898bc972ce903b787",
+          "response_sha256": "76720ac255c56394aafedcc595c46fdad096552ea8e9a4d09df8a46c7ccf2602"
+        }
+      ],
+      "inference_call_count": 1,
+      "pipeline_record_sha256": "d008459c1a662e97d041c86114202595cf62df8b786ea5439a154812d3843727"
+    },
+    {
+      "id": "H06",
+      "category": null,
+      "question": "What is the Toyota Land Cruiser's maximum towing capacity in kilograms?",
+      "expected_manual_ids": [
+        "toyota_land_cruiser_2027_assistance"
+      ],
+      "routed_manual_ids": [
+        "toyota_land_cruiser_2027_assistance"
+      ],
+      "expected_answer": "The supplied Toyota Land Cruiser driving-support excerpt does not specify a towing capacity in kilograms; do not infer one from trailer-assistance passages.",
+      "answer": "I could not find a sufficiently relevant passage in the indexed manuals, so I cannot establish a supported answer. This does not prove the feature or value is absent.",
+      "status": "insufficient_evidence",
+      "outcome": "correct_abstention",
+      "failure_cause": null,
+      "expected_source_units": [],
+      "selected_source_units": [],
+      "expected_source_units_found": [],
+      "citations": [],
+      "citation_checks": [],
+      "latency_seconds": 10.912383799994132,
+      "retrieval_seconds": 0.24922399999923073,
+      "verification_seconds": 0.0,
+      "inference_calls": [
+        {
+          "stage": "source_selection",
+          "seconds": 10.66059060000407,
+          "model": "qwen2.5:3b",
+          "prompt_eval_count": 690,
+          "eval_count": 50,
+          "done_reason": "stop",
+          "prompt_sha256": "7552c6c757091e0357cb4594ff782668026e08694ab50e19660ee65bbbad1672",
+          "response_sha256": "f31e91d614be2482aa7edfe9a852991d537f62428fb4921ab5b41c89e7f1fd43"
+        }
+      ],
+      "inference_call_count": 1,
+      "pipeline_record_sha256": "e7fad26dbeac7fe524d2e6c13f1ebac4bac8efa199f55e9f70fe0a322a9a614a"
+    }
+  ]
+}

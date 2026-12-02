@@ -1,0 +1,42 @@
+{
+  "holdout_id": "working-chatbot-unseen6",
+  "frozen_at_utc": "2026-11-23T13:43:30.579874+00:00",
+  "question_key_sha256": "219cbf0d77a388035ab66368b192a56cdc960acc7b714cad40fdf4b39545b87b",
+  "code_sha256": {
+    "app.py": "646e5b3dc73dd1622105d0e1ba8f536caa8a9369509d65e63e1b11c782253f9b",
+    "environment.py": "090adaf164445eacf0676685dcac0b0c64032ffb7ad6d3212c01550d832e9b2f",
+    "ingest.py": "e983e648b767c5d6f9c28558fec5f79c2aa8bf3682faca32aca342f98ca8adb3",
+    "legacy_rules.py": "cfac29e5f932ffd6a48e69df6a0ca92a294a300327e5d63f6cee534078cba88c",
+    "manuals.json": "6b4b1d46a12412aab5117aa93b7680d3ec7d0eb65e4b23113b572a5ba633ed4a",
+    "original_ui_assets.py": "7ae8e6dfdfde730d9f2075f16c8b7c2e0ef1fcac07800a083dae5d8913dcbc43",
+    "pipeline.py": "bc1584f08e7b3305cca26190e5da82573c40a4b1ca159317371c318c854212b0",
+    "retrieval.py": "c67010f75f4265df6ea22991bcac90f86b39776d2d086b4c2d03fedd98f91a90",
+    "routing.py": "9c4dd3c5f121da5a170807924c0b798b52d5c32e9be68455569a738e526b68bb",
+    "run_regression.py": "e8a21c7ad27933011b15e4db5cf6fa116057f1d99f547a762edc5d1455def827",
+    "run_holdout.py": "f33a433581c0b2777e8c44dd409753dc3ce8f8813638390bcd712564ae2d8a68",
+    "tests/test_pipeline.py": "b65640b7607beaf424901cdd6818a441e4eda4fd33e4b00db197c34d862efaba"
+  },
+  "implementation_sha256": "21e1aebc88bcf34627785c7d8b14d6eb1871183986a2eec4450f9c29dab75cde",
+  "corpus_sha256": "875e3b0da7f48eb9a1e20596ab1d9c0098a9cb1ce09447ca9cecf2218c2a5b22",
+  "model": {
+    "name": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b"
+  },
+  "configuration": {
+    "pipeline_version": "evidence-quoted-qwen-1",
+    "selector_prompt_sha256": "60583f11f701fca0ea50dada4dd096105bf03ac91ff134bfd28bb468e8a0cb7d",
+    "selector_options": {
+      "temperature": 0,
+      "num_ctx": 4096,
+      "num_thread": 6,
+      "num_batch": 128,
+      "num_predict": 500
+    },
+    "model_calls": "One local Ollama source-selection call per question when retrieval has evidence; no Qwen answer generation.",
+    "retrieval": "Shared cached MiniLM semantic vectors plus BM25, reciprocal-rank fusion, document-aware MiniLM cross-encoder; existing pinned local snapshots.",
+    "passage_limit_per_manual": 3,
+    "quote_policy": "Only indexed source text is quoted in final answers; citations are generated from source provenance.",
+    "model_downloads": false,
+    "ollama_configuration_changes": false
+  }
+}
